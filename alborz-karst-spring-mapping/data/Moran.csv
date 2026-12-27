@@ -1,5 +1,0 @@
-﻿Weight_Scheme,Model,k_NN,Moran_I,Phase12_Ref,Expected_I,Null_95_lo,Null_95_hi,p_perm_999
-UTM-39N | sym_avg_bin | ties=False,Full RF (12 predictors),4,0.2992,0.2992,-0.0034,-0.0718,0.0741,0.001
-UTM-39N | sym_avg_bin | ties=False,Full RF (12 predictors),8,0.1896,0.1896,-0.0034,-0.0491,0.0541,0.001
-UTM-39N | sym_avg_bin | ties=False,RF without explicit carbonate,4,0.4159,0.4159,-0.0034,-0.0773,0.072,0.001
-UTM-39N | sym_avg_bin | ties=False,RF without explicit carbonate,8,0.3184,0.3184,-0.0034,-0.0507,0.057,0.001
