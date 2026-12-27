@@ -1,0 +1,8 @@
+﻿Susceptibility_Class,Pixel_Count,Pixel_Share_Pct,Geodesic_Area_km2,Geodesic_Area_Pct,Valid_Springs,Spring_Share_Pct,FR
+Very Low (0.0–0.2),5199471,66.37,41621.46,66.31,0,0.0,0.0
+Low (0.2–0.4),680764,8.69,5476.47,8.72,0,0.0,0.0
+Moderate (0.4–0.6),897840,11.46,7209.91,11.49,1,0.68,0.06
+High (0.6–0.8),781562,9.98,6267.92,9.99,25,17.12,1.71
+Very High (0.8–1.0),273961,3.5,2196.56,3.5,120,82.19,23.49
+High + Very High Combined,1055523,13.47,8464.47,13.48,145,99.32,
+Total Valid Domain (1 boundary spring unclassified),7833598,100.0,62772.32,100.0,146,100.0,1.0
